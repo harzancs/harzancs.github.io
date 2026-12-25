@@ -5,8 +5,8 @@
   "scripts": {
     "build:html": "node src/build.js",
     "build:css": "tailwindcss -i src/input.css -o assets/style.css --minify",
-    "build": "npm run build:html && npm run build:css",
-    "dev": "node --watch src/build.js & tailwindcss -i src/input.css -o assets/style.css --watch",
+    "build": "npm run build:css && npm run build:html",
+    "dev": "tailwindcss -i src/input.css -o assets/style.css --watch=always & node --watch-path=src --watch-path=assets src/build.js",
     "format": "prettier --write src assets/main.js"
   },
   "repository": {

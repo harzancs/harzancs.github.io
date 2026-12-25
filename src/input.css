@@ -1,5 +1,5 @@
 @import 'tailwindcss' source(none);
-@source "../index.html";
+@source "./**/*.js";
 
 @theme {
   --font-sans: 'Poppins', 'Kanit', ui-sans-serif, system-ui, sans-serif;
