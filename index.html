@@ -163,16 +163,67 @@
     </section>
     <main>
       <section id="about" class="section wrap">
-        <p class="eyebrow">บทสรุปประวัติการทำงาน</p>
-        <h2 class="title">Professional Summary</h2>
-        <p class="mt-6 max-w-3xl text-lg leading-relaxed text-slate-600">
-          Results-driven Mid-Level Flutter Developer with 6+ years of software development experience, specializing in
-          high-performance cross-platform mobile apps using Flutter, Dart, and the BLoC pattern. Proven track record in
-          delivering enterprise-grade applications for leading banking (TTB bank) and telecommunications (myAIS v2)
-          clients. Skilled in Monorepo (Melos), Modular Architecture, and end-to-end App Store &amp; Google Play
-          publishing. Experienced in leading code reviews, mentoring developers, and actively refining technical English
-          communication at AEP English School.
-        </p>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="eyebrow">บทสรุปประวัติการทำงาน</p>
+            <h2 class="title">Professional Summary</h2>
+          </div>
+
+          <div class="ml-auto flex gap-2" role="group" aria-label="Language / ภาษา">
+            <button type="button" class="filter" data-set-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="filter" data-set-lang="th" aria-pressed="false">ไทย</button>
+          </div>
+        </div>
+        <div class="mt-8 grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
+          <div class="lg:col-span-7">
+            <p
+              class="text-base leading-relaxed text-slate-600 sm:text-lg 2xl:text-xl 2xl:leading-loose"
+              data-lang="en"
+              lang="en"
+            >
+              Results-driven Mid-Level Flutter Developer with 6+ years of software development experience, specializing
+              in high-performance cross-platform mobile apps using Flutter, Dart, and the BLoC pattern. Proven track
+              record in delivering enterprise-grade applications for leading banking (TTB bank) and telecommunications
+              (myAIS v2) clients. Skilled in Monorepo (Melos), Modular Architecture, and end-to-end App Store &amp;
+              Google Play publishing. Experienced in leading code reviews, mentoring developers, and actively refining
+              technical English communication at AEP English School.
+            </p>
+            <p
+              class="text-base leading-relaxed text-slate-600 sm:text-lg 2xl:text-xl 2xl:leading-loose"
+              data-lang="th"
+              lang="th"
+              hidden
+            >
+              Mid-Level Flutter Developer ที่มุ่งเน้นผลลัพธ์ มีประสบการณ์พัฒนาซอฟต์แวร์มากกว่า 6 ปี เชี่ยวชาญการพัฒนาแอปมือถือ
+              cross-platform ประสิทธิภาพสูงด้วย Flutter, Dart และ BLoC pattern
+              มีผลงานส่งมอบแอปพลิเคชันระดับองค์กรให้ลูกค้าชั้นนำด้านธนาคาร (ธนาคาร TTB) และโทรคมนาคม (myAIS v2) ถนัด Monorepo
+              (Melos), Modular Architecture และการเผยแพร่แอปขึ้น App Store และ Google Play ครบทุกขั้นตอน
+              มีประสบการณ์นำการรีวิวโค้ดและเป็นพี่เลี้ยงให้นักพัฒนา ปัจจุบันกำลังฝึกภาษาอังกฤษสำหรับงานเทคนิคที่ AEP English School
+            </p>
+          </div>
+          <ul class="grid gap-4 sm:grid-cols-2 lg:col-span-5">
+            <li class="card flex flex-col justify-center">
+              <span class="text-2xl font-bold text-sky-700 2xl:text-3xl">6+</span>
+              <span class="desc mt-2" data-lang="en" lang="en">Years of software development</span
+              ><span class="desc mt-2" data-lang="th" lang="th" hidden>ปีในสายพัฒนาซอฟต์แวร์</span>
+            </li>
+            <li class="card flex flex-col justify-center">
+              <span class="text-2xl font-bold text-sky-700 2xl:text-3xl">Flutter</span>
+              <span class="desc mt-2" data-lang="en" lang="en">Cross-platform apps with Dart and BLoC</span
+              ><span class="desc mt-2" data-lang="th" lang="th" hidden>แอป cross-platform ด้วย Dart และ BLoC</span>
+            </li>
+            <li class="card flex flex-col justify-center">
+              <span class="text-2xl font-bold text-sky-700 2xl:text-3xl">Enterprise</span>
+              <span class="desc mt-2" data-lang="en" lang="en">Banking (TTB) and telecom (myAIS v2)</span
+              ><span class="desc mt-2" data-lang="th" lang="th" hidden>ธนาคาร (TTB) และโทรคมนาคม (myAIS v2)</span>
+            </li>
+            <li class="card flex flex-col justify-center">
+              <span class="text-2xl font-bold text-sky-700 2xl:text-3xl">2 Stores</span>
+              <span class="desc mt-2" data-lang="en" lang="en">App Store and Google Play publishing</span
+              ><span class="desc mt-2" data-lang="th" lang="th" hidden>เผยแพร่ขึ้น App Store และ Google Play</span>
+            </li>
+          </ul>
+        </div>
       </section>
       <section id="skills" class="section wrap pt-0 sm:pt-0">
         <p class="eyebrow">ทักษะความสามารถ</p>
@@ -339,6 +390,7 @@
               <p class="eyebrow">ประสบการณ์การทำงาน</p>
               <h2 class="title">Work Experience</h2>
             </div>
+
             <div class="ml-auto flex gap-2" role="group" aria-label="Language / ภาษา">
               <button type="button" class="filter" data-set-lang="en" aria-pressed="true">EN</button>
               <button type="button" class="filter" data-set-lang="th" aria-pressed="false">ไทย</button>

@@ -1,6 +1,6 @@
 import { jobCard } from '../components/job-card.js';
 import { sectionHeading } from '../components/section-heading.js';
-import { toggleButton } from '../components/toggle-button.js';
+import { languageSwitch } from '../components/language-switch.js';
 
 const jobs = [
   {
@@ -149,10 +149,7 @@ export const experience = () => `
     <div class="wrap">
       <div class="flex flex-wrap items-end justify-between gap-4">
         <div>${sectionHeading('ประสบการณ์การทำงาน', 'Work Experience')}</div>
-        <div class="ml-auto flex gap-2" role="group" aria-label="Language / ภาษา">
-          ${toggleButton('data-set-lang', 'en', 'EN', true)}
-          ${toggleButton('data-set-lang', 'th', 'ไทย')}
-        </div>
+        ${languageSwitch()}
       </div>
       <ol class="mt-8 space-y-6 border-l-2 border-slate-200">${jobs.map(jobCard).join('')}</ol>
     </div>

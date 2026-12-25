@@ -1,10 +1,11 @@
-// Marks the clicked button as the only pressed one in its group, then calls onSelect.
+// Marks every button with the clicked value as pressed, then calls onSelect.
 function toggleGroup(attribute, onSelect) {
   const buttons = document.querySelectorAll(`[${attribute}]`);
   buttons.forEach((button) => {
     button.addEventListener('click', () => {
-      buttons.forEach((other) => other.setAttribute('aria-pressed', other === button));
-      onSelect(button.getAttribute(attribute));
+      const value = button.getAttribute(attribute);
+      buttons.forEach((other) => other.setAttribute('aria-pressed', other.getAttribute(attribute) === value));
+      onSelect(value);
     });
   });
 }
@@ -16,7 +17,7 @@ toggleGroup('data-filter', (category) => {
   });
 });
 
-// Work experience language
+// Language of the bilingual sections
 toggleGroup('data-set-lang', (language) => {
   document.querySelectorAll('[data-lang]').forEach((element) => {
     element.hidden = element.dataset.lang !== language;
