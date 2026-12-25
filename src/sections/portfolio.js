@@ -208,7 +208,7 @@ const projects = [
     links: [
       {
         label: 'View',
-        url: 'http://www.surat2.thailocallink.com/demo/frontpage',
+        url: 'https://surat2.go.th/2021/frontpage',
       },
     ],
   },
