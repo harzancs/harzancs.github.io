@@ -1,0 +1,109 @@
+@import 'tailwindcss' source(none);
+@source "../index.html";
+
+@theme {
+  --font-sans: 'Poppins', 'Kanit', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-6xl px-5 sm:px-8;
+  }
+  .section {
+    @apply py-16 sm:py-24;
+  }
+  .eyebrow {
+    @apply text-sm font-medium text-sky-700;
+  }
+  .title {
+    @apply mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl;
+  }
+  .card {
+    @apply rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 transition duration-300 hover:shadow-lg hover:ring-sky-300;
+  }
+  .project {
+    @apply flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 transition duration-300 hover:shadow-lg hover:ring-sky-300;
+  }
+  .shots {
+    @apply flex h-60 items-center justify-center gap-3 bg-gradient-to-br from-slate-100 to-sky-50 p-4;
+  }
+  .shots button {
+    @apply flex h-full min-w-0 cursor-zoom-in items-center justify-center rounded-lg focus-visible:outline-2 focus-visible:outline-sky-500;
+  }
+  .shots img {
+    @apply max-h-full max-w-full rounded-lg shadow-md transition duration-300 hover:scale-105;
+  }
+  .body {
+    @apply flex flex-1 flex-col gap-2 p-6;
+  }
+  .name {
+    @apply font-semibold text-slate-900;
+  }
+  .desc {
+    @apply text-sm leading-relaxed text-slate-600;
+  }
+  .meta {
+    @apply text-xs font-medium text-slate-500;
+  }
+  .links {
+    @apply mt-auto flex flex-wrap gap-2 pt-3;
+  }
+  .btn-sm {
+    @apply rounded-full bg-sky-950 px-4 py-1.5 text-xs font-medium text-white transition hover:bg-sky-400 hover:text-slate-900;
+  }
+  .filter {
+    @apply cursor-pointer rounded-full px-5 py-2 text-sm font-medium text-slate-600 ring-1 ring-slate-300 transition hover:ring-sky-400 aria-pressed:bg-sky-950 aria-pressed:text-white aria-pressed:ring-sky-950;
+  }
+  .social {
+    @apply grid size-11 place-items-center rounded-full bg-white/10 text-white ring-1 ring-white/15 transition hover:-translate-y-1 hover:bg-sky-400 hover:text-slate-900;
+  }
+  .job {
+    @apply relative pl-8;
+  }
+  .job::before {
+    content: '';
+    @apply absolute top-7 -left-[7px] size-3.5 rounded-full border-2 border-sky-500 bg-white;
+  }
+  .chip {
+    @apply flex items-center gap-2 rounded-full bg-slate-100 py-1.5 pr-3 pl-2.5 text-xs font-medium text-slate-700;
+  }
+  .date {
+    @apply inline-block rounded-full bg-sky-100 px-3 py-1 text-xs font-medium text-sky-800;
+  }
+  .nav-link {
+    @apply block whitespace-nowrap rounded-full px-3 py-1.5 transition hover:bg-sky-100 hover:text-sky-800;
+  }
+  .chips {
+    @apply mt-4 flex flex-wrap gap-2;
+  }
+  .chip img {
+    @apply size-4;
+  }
+  .job-title {
+    @apply mt-3 text-lg font-semibold text-slate-900;
+  }
+  .job-company {
+    @apply text-sm font-medium text-sky-700;
+  }
+  .job-client {
+    @apply mt-2 text-sm font-medium text-slate-700;
+  }
+  .job-points {
+    @apply mt-3 list-disc space-y-1 pl-5;
+  }
+  .cover {
+    @apply flex h-60 flex-col items-center justify-center gap-3 bg-gradient-to-br from-sky-900 to-sky-950 p-4 text-white;
+  }
+}

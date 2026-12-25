@@ -1,0 +1,30 @@
+{
+  "name": "harzancs.github.io",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build:html": "node src/build.js",
+    "build:css": "tailwindcss -i src/input.css -o assets/style.css --minify",
+    "build": "npm run build:html && npm run build:css",
+    "dev": "node --watch src/build.js & tailwindcss -i src/input.css -o assets/style.css --watch",
+    "format": "prettier --write src assets/main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harzancs/harzancs.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/harzancs/harzancs.github.io/issues"
+  },
+  "homepage": "https://github.com/harzancs/harzancs.github.io#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}
