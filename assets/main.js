@@ -1,0 +1,44 @@
+// Marks the clicked button as the only pressed one in its group, then calls onSelect.
+function toggleGroup(attribute, onSelect) {
+  const buttons = document.querySelectorAll(`[${attribute}]`);
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      buttons.forEach((other) => other.setAttribute('aria-pressed', other === button));
+      onSelect(button.getAttribute(attribute));
+    });
+  });
+}
+
+// Portfolio filter
+toggleGroup('data-filter', (category) => {
+  document.querySelectorAll('[data-cat]').forEach((card) => {
+    card.hidden = category !== 'all' && card.dataset.cat !== category;
+  });
+});
+
+// Work experience language
+toggleGroup('data-set-lang', (language) => {
+  document.querySelectorAll('[data-lang]').forEach((element) => {
+    element.hidden = element.dataset.lang !== language;
+  });
+});
+
+// Screenshot viewer
+const zoom = document.getElementById('zoom');
+const zoomImage = zoom.querySelector('img');
+
+document.querySelectorAll('[data-zoom]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const image = button.querySelector('img');
+    zoomImage.src = image.src;
+    zoomImage.alt = image.alt;
+    zoom.showModal();
+  });
+});
+
+// Close when the backdrop is clicked
+zoom.addEventListener('click', (event) => {
+  if (event.target === zoom) zoom.close();
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
